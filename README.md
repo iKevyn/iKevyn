@@ -15,8 +15,6 @@ I build and maintain Shopify and Nuvemshop storefronts for Brazilian brands, and
 | --- | --- |
 | [Portfolio](https://ikevyn.github.io/LP-Kevyn/) | My work in production, behind the screen too |
 | [Sisifo](https://github.com/iKevyn/sisifo) | Mac app that reads WhatsApp work groups and summarizes them with Claude |
-| [Ren](https://ikevyn.github.io/calistenic-app/) | Mobile-first calisthenics tracker with streaks, records and charts |
-| [Markup Calculator](https://ikevyn.github.io/Markup-Calculator/) | Pricing tool for online stores |
 | [Tangerina](https://ikevyn.github.io/LP-Tangerine/) | Landing page for a creative studio |
 | [Shopify Impact customs](https://github.com/iKevyn/Shopify-impact-theme-customs) | Liquid snippets: fast search and a discount wheel |
 
