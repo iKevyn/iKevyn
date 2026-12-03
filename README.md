@@ -14,6 +14,7 @@ By day I build and maintain Shopify and Nuvemshop storefronts for Brazilian bran
 | | |
 | --- | --- |
 | [**Onigiri**](https://github.com/iKevyn/onigiri) | Sales assistant CRM that finds leads, audits their sites, drafts outreach with local AI and runs a WhatsApp pipeline. Node, Postgres, Cloudflare Workers |
+| [**Jelly**](https://github.com/iKevyn/jelly) | Element analytics for online stores: who saw, clicked and bought from each pop-up, banner and upsell. Next.js, Cloudflare Workers |
 | [**Sisifo**](https://github.com/iKevyn/sisifo) | Mac app that reads your WhatsApp work groups and turns them into tasks and summaries with Claude |
 | [**Bento**](https://github.com/iKevyn/bento) | A chat-style Mac front-end for Claude Code |
 
